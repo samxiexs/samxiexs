@@ -41,15 +41,14 @@ I am currently a student in CSE at **Georgia Tech**. Prior to that, I worked for
 <!--START_SECTION:waka-->
 
 ```txt
-From: 07 December 2026 - To: 14 December 2026
+From: 08 December 2026 - To: 15 December 2026
 
-Total Time: 3 hrs 40 mins
+Total Time: 5 hrs 22 mins
 
-Other      4 hrs 10 mins         █████████████▒░░░░░░░░░░░   53.23 %
-TeX        3 hrs 15 mins         ██████████▒░░░░░░░░░░░░░░   41.45 %
-Text       15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.33 %
-Markdown   9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.92 %
-BibTeX     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
+Other      5 hrs 9 mins          ████████████▒░░░░░░░░░░░░   49.03 %
+TeX        5 hrs 9 mins          ████████████▒░░░░░░░░░░░░   49.00 %
+Markdown   12 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.92 %
+BibTeX     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 %
 ```
 
 <!--END_SECTION:waka-->
